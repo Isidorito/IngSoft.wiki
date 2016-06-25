@@ -16,9 +16,9 @@
  
     Codigo    |   Significado    
 ------------- | ------------------------
-     UR:      |   Usuario Registrado
-     UnR:     |   Usuario no Registrado
-     Admin:   |   Administrador
-     UP:      |   Usuario Premmium
+     `UR`:    |   Usuario Registrado
+     `UnR`:   |   Usuario no Registrado
+     `Admin`: |   Administrador
+     `UP`:    |   Usuario Premmium
 
 
