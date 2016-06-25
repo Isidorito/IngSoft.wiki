@@ -1,12 +1,16 @@
 Welcome to the IngSoft wiki!
 
-Pivotal Tracker: [RoSas](https://www.pivotaltracker.com/n/projects/1604597)
+* Links
+ * Pivotal Tracker: [RoSas](https://www.pivotaltracker.com/n/projects/1604597)
+ * GDrive Folder: [Carpeta](http://cor.to/ingsistemas2016)
 
-GDrive Folder: [Carpeta](http://cor.to/ingsistemas2016)
+Referencias:
+ 
+    Codigo    |   Significado    
+------------- | ------------------------
+     UR:      |   Usuario Registrado
+     UnR:     |   Usuario no Registrado
+     Admin:   |   Administrador
+     UP:      |   Usuario Premmium
 
-Referencias: 
 
-     UR:     Usuario Registrado
-     UnR:    Usuario no Registrado
-     Admin:  Administrador
-     UP:     Usuario Premmium
