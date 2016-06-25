@@ -1,4 +1,4 @@
-**Welcome to the IngSoft wiki!**
+**Welcome to the IngSoft wiki!**  :beers: 
 
 * **Files**
  * IEEE 830: [v2](https://github.com/Isidorito/IngSoft/blob/master/Dise%C3%B1o_v2.doc)
