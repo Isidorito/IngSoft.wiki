@@ -1,1 +1,0 @@
-![RoSas Inc.](https://github.com/Isidorito/IngSoft/blob/master/Logo.jpg)
