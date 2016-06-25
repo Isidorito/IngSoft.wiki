@@ -2,6 +2,8 @@ Welcome to the IngSoft wiki!
 
 Pivotal Tracker: [RoSas](https://www.pivotaltracker.com/n/projects/1604597)
 
+GDrive Folder: [Carpeta](cor.to/ingsistemas2016)
+
 Referencias: 
 
      UR:     Usuario Registrado
