@@ -1,7 +1,7 @@
 **Welcome to the IngSoft wiki!**  :beers: 
 
 * **Files**
- * IEEE 830: [v2](https://github.com/Isidorito/IngSoft/blob/master/Dise%C3%B1o_v2.doc)
+ * IEEE 830: [v3](https://github.com/Isidorito/IngSoft/blob/master/Dise%C3%B1o_v3.doc)
 * **Links**
  * Pivotal Tracker: [RoSas](https://www.pivotaltracker.com/n/projects/1604597)
  * GDrive Folder: [Carpeta](http://cor.to/ingsistemas2016)
